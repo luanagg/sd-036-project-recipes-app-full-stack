@@ -70,8 +70,8 @@ O projeto é composto por 4 entidades importantes em sua estrutura:
   <summary><strong>🗓 Data de Entrega</strong></summary>
 
 - Este projeto é em grupo;
-- Serão `X` dias de projeto;
-- Data de entrega para avaliação regular do projeto: `DD/MM/YYYY - 14:00h`.
+- Serão `04` dias letivos de projeto;
+- Data de entrega para avaliação do projeto: `03/06/2024 - 23:59h`.
 
   </details>
  <br />
@@ -182,6 +182,8 @@ Uma dica final é seguir os passos de criação de forma semelhante ao que foi r
 ├── docker-compose.yml
 └── README.md
 ```
+A estrutura demonstrada acima é apenas uma sugestão. O grupo tem total autonomia para optar por uma organização diferente de diretórios e camadas.
+
 
 ## 01 - Primeiros passos para criação de um back-end para o projeto `Recipes App`
 
